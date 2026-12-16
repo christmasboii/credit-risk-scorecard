@@ -1,0 +1,29 @@
+# data & secrets
+data/
+*.zip
+*.csv
+*.parquet
+*.duckdb
+*.duckdb.wal
+.env
+# models
+models/
+*.pkl
+*.joblib
+*.txt.model
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+!reports/**/*.csv
+!exports/**/*.csv
+!evals/**/*.csv
+reports/run_log*.txt
+.cache/
+# row-level exports derived from competition data: generated locally, never published
+exports/fact_applications.csv
+exports/dim_customer.csv
+exports/fact_reason_codes.csv

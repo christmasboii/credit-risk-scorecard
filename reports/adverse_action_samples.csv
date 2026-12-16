@@ -1,0 +1,201 @@
+SK_ID_CURR,score,reason_1,reason_2,reason_3,template_letter,llm_letter,llm_used
+333808,506.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,cc_util_last6m,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. High credit card utilisation in the last 6 months
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, education level associated with higher repayment risk, and high credit card utilization in the last six months.",True
+375531,528.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,EXT_SOURCE_3,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. Low credit score from external bureau 3
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, your education level associated with higher repayment risk, and a low credit score from external bureau 3.",True
+197825,527.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,inst_late_share,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. History of late instalment payments
+You may request a copy of the information used in this decision.","We are unable to approve your application at this time. This decision is based on low credit scores from external credit bureaus, your education level, which is associated with a higher repayment risk, and a history of late instalment payments.",True
+134035,520.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,inst_late_share,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. History of late instalment payments
+You may request a copy of the information used in this decision.","We are unable to approve your application at this time. This decision is based on low credit scores from external credit bureaus, your education level, which is associated with a higher repayment risk, and a history of late instalment payments.",True
+277870,512.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,CREDIT_TO_GOODS,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. Loan amount is high relative to the price of the goods financed
+You may request a copy of the information used in this decision.","We are unable to approve your application at this time. This decision is based on low credit scores from external credit bureaus, your education level, which is associated with a higher repayment risk, and the fact that your requested loan amount is high relative to the price of the goods being financed. We appreciate your interest in our services.",True
+208754,528.0,EXT_SOURCE_MEAN,EXT_SOURCE_3,NAME_EDUCATION_TYPE,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Low credit score from external bureau 3
+  3. Education level associated with higher repayment risk
+You may request a copy of the information used in this decision.","We are writing to let you know we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, including a low credit score from external bureau 3. Additionally, we consider education level associated with higher repayment risk when evaluating applications. We appreciate the time you took to apply with us.",True
+220723,521.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,bur_active_debt_ratio,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. High outstanding balance on existing loans with other lenders
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, an education level associated with higher repayment risk, and a high outstanding balance on existing loans with other lenders.",True
+106710,521.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,REGION_RATING_CLIENT_W_CITY,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. Regional risk rating of the applicant's city
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, education level associated with higher repayment risk, and the regional risk rating of your city.",True
+120479,512.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,EXT_SOURCE_3,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. Low credit score from external bureau 3
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, your education level associated with higher repayment risk, and a low credit score from external bureau 3.",True
+205548,520.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,cc_util_last6m,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. High credit card utilisation in the last 6 months
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, education level associated with higher repayment risk, and high credit card utilization in the last six months.",True
+241799,519.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,cc_util_last6m,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. High credit card utilisation in the last 6 months
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, education level associated with higher repayment risk, and high credit card utilization in the last six months.",True
+208335,517.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,pos_months,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. Short repayment history on point-of-sale loans
+You may request a copy of the information used in this decision.","We regret that we cannot approve your application at this time. This decision is based on low credit scores from external credit bureaus, your education level associated with higher repayment risk, and a short repayment history on point-of-sale loans.",True
+139478,510.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,EXT_SOURCE_3,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. Low credit score from external bureau 3
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, your education level associated with higher repayment risk, and a low credit score from external bureau 3.",True
+315290,524.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,bur_active_debt_ratio,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. High outstanding balance on existing loans with other lenders
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, an education level associated with higher repayment risk, and a high outstanding balance on existing loans with other lenders.",True
+277805,520.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,EXT_SOURCE_3,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. Low credit score from external bureau 3
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, your education level associated with higher repayment risk, and a low credit score from external bureau 3.",True
+144096,526.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,bur_active_debt_ratio,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. High outstanding balance on existing loans with other lenders
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, an education level associated with higher repayment risk, and a high outstanding balance on existing loans with other lenders.",True
+124036,523.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,pos_months,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. Short repayment history on point-of-sale loans
+You may request a copy of the information used in this decision.","We regret that we cannot approve your application at this time. This decision is based on low credit scores from external credit bureaus, your education level associated with higher repayment risk, and a short repayment history on point-of-sale loans.",True
+136497,527.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,EXT_SOURCE_3,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. Low credit score from external bureau 3
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, your education level associated with higher repayment risk, and a low credit score from external bureau 3.",True
+151091,512.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,CREDIT_TO_GOODS,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. Loan amount is high relative to the price of the goods financed
+You may request a copy of the information used in this decision.","We are unable to approve your application at this time. This decision is based on low credit scores from external credit bureaus, your education level, which is associated with a higher repayment risk, and the fact that your requested loan amount is high relative to the price of the goods being financed. We appreciate your interest in our services.",True
+320563,511.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,bur_active_debt_ratio,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. High outstanding balance on existing loans with other lenders
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, an education level associated with higher repayment risk, and a high outstanding balance on existing loans with other lenders.",True
+294472,519.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,EXT_SOURCE_3,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. Low credit score from external bureau 3
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, your education level associated with higher repayment risk, and a low credit score from external bureau 3.",True
+359840,523.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,bur_active_debt_ratio,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. High outstanding balance on existing loans with other lenders
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, an education level associated with higher repayment risk, and a high outstanding balance on existing loans with other lenders.",True
+243771,514.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,EXT_SOURCE_3,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. Low credit score from external bureau 3
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, your education level associated with higher repayment risk, and a low credit score from external bureau 3.",True
+239613,522.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,inst_late_share,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. History of late instalment payments
+You may request a copy of the information used in this decision.","We are unable to approve your application at this time. This decision is based on low credit scores from external credit bureaus, your education level, which is associated with a higher repayment risk, and a history of late instalment payments.",True
+323876,520.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,CREDIT_TO_GOODS,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. Loan amount is high relative to the price of the goods financed
+You may request a copy of the information used in this decision.","We are unable to approve your application at this time. This decision is based on low credit scores from external credit bureaus, your education level, which is associated with a higher repayment risk, and the fact that your requested loan amount is high relative to the price of the goods being financed. We appreciate your interest in our services.",True
+141242,528.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,CREDIT_TO_GOODS,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. Loan amount is high relative to the price of the goods financed
+You may request a copy of the information used in this decision.","We are unable to approve your application at this time. This decision is based on low credit scores from external credit bureaus, your education level, which is associated with a higher repayment risk, and the fact that your requested loan amount is high relative to the price of the goods being financed. We appreciate your interest in our services.",True
+200822,525.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,EXT_SOURCE_3,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. Low credit score from external bureau 3
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, your education level associated with higher repayment risk, and a low credit score from external bureau 3.",True
+147136,515.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,inst_late_share,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. History of late instalment payments
+You may request a copy of the information used in this decision.","We are unable to approve your application at this time. This decision is based on low credit scores from external credit bureaus, your education level, which is associated with a higher repayment risk, and a history of late instalment payments.",True
+249918,499.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,bur_active_debt_ratio,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. High outstanding balance on existing loans with other lenders
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, an education level associated with higher repayment risk, and a high outstanding balance on existing loans with other lenders.",True
+407115,500.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,EXT_SOURCE_3,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. Low credit score from external bureau 3
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, your education level associated with higher repayment risk, and a low credit score from external bureau 3.",True
+176645,524.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,CREDIT_TO_GOODS,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. Loan amount is high relative to the price of the goods financed
+You may request a copy of the information used in this decision.","We are unable to approve your application at this time. This decision is based on low credit scores from external credit bureaus, your education level, which is associated with a higher repayment risk, and the fact that your requested loan amount is high relative to the price of the goods being financed. We appreciate your interest in our services.",True
+238119,506.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,EXT_SOURCE_3,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. Low credit score from external bureau 3
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, your education level associated with higher repayment risk, and a low credit score from external bureau 3.",True
+222361,506.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,cc_util_last6m,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. High credit card utilisation in the last 6 months
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, education level associated with higher repayment risk, and high credit card utilization in the last six months.",True
+301231,506.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,CREDIT_TO_GOODS,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. Loan amount is high relative to the price of the goods financed
+You may request a copy of the information used in this decision.","We are unable to approve your application at this time. This decision is based on low credit scores from external credit bureaus, your education level, which is associated with a higher repayment risk, and the fact that your requested loan amount is high relative to the price of the goods being financed. We appreciate your interest in our services.",True
+278291,526.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,OCCUPATION_TYPE,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. Occupation category associated with higher repayment risk
+You may request a copy of the information used in this decision.","Thank you for your application. We are unable to approve your request at this time. This decision is based on your low credit scores from external credit bureaus. Additionally, your education level and occupation category are associated with higher repayment risk, as determined by our evaluation criteria.",True
+226920,484.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,bur_active_debt_ratio,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. High outstanding balance on existing loans with other lenders
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, an education level associated with higher repayment risk, and a high outstanding balance on existing loans with other lenders.",True
+238091,509.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,REGION_RATING_CLIENT_W_CITY,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. Regional risk rating of the applicant's city
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, education level associated with higher repayment risk, and the regional risk rating of your city.",True
+420216,517.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,bur_active_debt_ratio,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. High outstanding balance on existing loans with other lenders
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, an education level associated with higher repayment risk, and a high outstanding balance on existing loans with other lenders.",True
+291344,510.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,bur_active_debt_ratio,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. High outstanding balance on existing loans with other lenders
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, an education level associated with higher repayment risk, and a high outstanding balance on existing loans with other lenders.",True
+369632,518.0,EXT_SOURCE_MEAN,NAME_EDUCATION_TYPE,EXT_SOURCE_3,"We are unable to approve your application at this time. The principal reasons were:
+  1. Low credit scores from external credit bureaus
+  2. Education level associated with higher repayment risk
+  3. Low credit score from external bureau 3
+You may request a copy of the information used in this decision.","We regret to inform you that we cannot approve your credit application at this time. This decision is based on low credit scores from external credit bureaus, your education level associated with higher repayment risk, and a low credit score from external bureau 3.",True

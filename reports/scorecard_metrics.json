@@ -1,0 +1,34 @@
+{
+  "n_train": 246008,
+  "n_test": 61503,
+  "bad_rate_train": 0.08072908198107379,
+  "n_candidate_features": 172,
+  "n_selected": 33,
+  "dropped_wrong_sign": [
+    "DAYS_BIRTH",
+    "AMT_GOODS_PRICE",
+    "REG_CITY_NOT_WORK_CITY",
+    "BUR_DEBT_TO_INCOME",
+    "bur_n_loans_last_year",
+    "prev_n_refused_last_year"
+  ],
+  "cv_mean": {
+    "auc": 0.7558,
+    "gini": 0.5115,
+    "ks": 0.3868
+  },
+  "cv_std": {
+    "auc": 0.0039,
+    "gini": 0.0077,
+    "ks": 0.0056
+  },
+  "holdout": {
+    "auc": 0.762,
+    "gini": 0.524,
+    "ks": 0.3901
+  },
+  "score_range_test": [
+    461.4578586171731,
+    660.7550775510911
+  ]
+}

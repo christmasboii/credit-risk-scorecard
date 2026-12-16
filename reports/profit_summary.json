@@ -1,0 +1,66 @@
+{
+  "assumptions": {
+    "margin_on_good": 0.1,
+    "lgd": 0.45,
+    "ead": "AMT_CREDIT",
+    "breakeven_pd": 0.1818,
+    "evaluation": "30,752 holdout applicants (calibration-evaluation half)"
+  },
+  "scorecard_margin_0.05": {
+    "best_approval_rate": 0.7089,
+    "best_cutoff": 553.0,
+    "profit_best_mn": 416.01,
+    "profit_approve_all_mn": 227.23,
+    "profit_at_80pct_mn": 399.7
+  },
+  "lgbm_margin_0.05": {
+    "best_approval_rate": 0.716,
+    "best_cutoff": 0.08626845553283165,
+    "profit_best_mn": 444.7,
+    "profit_approve_all_mn": 227.23,
+    "profit_at_80pct_mn": 436.93
+  },
+  "lgbm_isotonic_breakeven_rule_margin_0.05": {
+    "breakeven_pd": 0.1,
+    "approval_rate": 0.7401,
+    "profit_mn": 440.18
+  },
+  "scorecard_margin_0.10": {
+    "best_approval_rate": 0.9023,
+    "best_cutoff": 529.0,
+    "profit_best_mn": 1162.17,
+    "profit_approve_all_mn": 1075.54,
+    "profit_at_80pct_mn": 1131.57
+  },
+  "lgbm_margin_0.10": {
+    "best_approval_rate": 0.9052,
+    "best_cutoff": 0.19643202353679207,
+    "profit_best_mn": 1185.57,
+    "profit_approve_all_mn": 1075.54,
+    "profit_at_80pct_mn": 1159.69
+  },
+  "lgbm_isotonic_breakeven_rule_margin_0.10": {
+    "breakeven_pd": 0.1818,
+    "approval_rate": 0.8588,
+    "profit_mn": 1179.72
+  },
+  "scorecard_margin_0.15": {
+    "best_approval_rate": 0.9428,
+    "best_cutoff": 521.0,
+    "profit_best_mn": 1971.67,
+    "profit_approve_all_mn": 1923.86,
+    "profit_at_80pct_mn": 1863.45
+  },
+  "lgbm_margin_0.15": {
+    "best_approval_rate": 0.9532,
+    "best_cutoff": 0.281331065687074,
+    "profit_best_mn": 1989.06,
+    "profit_approve_all_mn": 1923.86,
+    "profit_at_80pct_mn": 1882.45
+  },
+  "lgbm_isotonic_breakeven_rule_margin_0.15": {
+    "breakeven_pd": 0.25,
+    "approval_rate": 0.9331,
+    "profit_mn": 1986.69
+  }
+}

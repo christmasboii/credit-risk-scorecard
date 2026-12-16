@@ -1,0 +1,30 @@
+{
+  "policy": "scorecard cut-off 529 pts / LightGBM top 90.5% (profit-maximising at 10% margin)",
+  "scorecard_CODE_GENDER_min_disparity_ratio": 0.9548,
+  "scorecard_CODE_GENDER_min_equal_opp_ratio": 0.9656,
+  "scorecard_age_band_min_disparity_ratio": 0.7951,
+  "scorecard_age_band_min_equal_opp_ratio": 0.8279,
+  "lgbm_CODE_GENDER_min_disparity_ratio": 0.9489,
+  "lgbm_CODE_GENDER_min_equal_opp_ratio": 0.9628,
+  "lgbm_age_band_min_disparity_ratio": 0.8466,
+  "lgbm_age_band_min_equal_opp_ratio": 0.8786,
+  "lgbm_single_auc": 0.7914,
+  "lgbm_single_age_min_disparity_ratio": 0.8458,
+  "lgbm_single_age_min_equal_opp_ratio": 0.8779,
+  "lgbm_single_bad_rate_approved": 0.0566,
+  "lgbm_no_age_auc": 0.7886,
+  "lgbm_no_age_age_min_disparity_ratio": 0.8356,
+  "lgbm_no_age_age_min_equal_opp_ratio": 0.869,
+  "lgbm_no_age_bad_rate_approved": 0.0571,
+  "removed_features": [
+    "DAYS_BIRTH",
+    "AGE_YEARS",
+    "EMPLOYED_TO_AGE",
+    "DAYS_EMPLOYED",
+    "YEARS_EMPLOYED",
+    "FLAG_NOT_EMPLOYED",
+    "OWN_CAR_AGE",
+    "DAYS_ID_PUBLISH",
+    "DAYS_REGISTRATION"
+  ]
+}

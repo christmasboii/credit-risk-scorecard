@@ -1,0 +1,26 @@
+{
+  "n_train": 246008,
+  "n_test": 61503,
+  "bad_rate_train": 0.08072908198107379,
+  "n_candidate_features": 175,
+  "n_selected": 41,
+  "cv_mean": {
+    "auc": 0.7583,
+    "gini": 0.5167,
+    "ks": 0.3908
+  },
+  "cv_std": {
+    "auc": 0.0042,
+    "gini": 0.0083,
+    "ks": 0.0081
+  },
+  "holdout": {
+    "auc": 0.7635,
+    "gini": 0.527,
+    "ks": 0.3936
+  },
+  "score_range_test": [
+    457.844629890806,
+    665.120983961313
+  ]
+}

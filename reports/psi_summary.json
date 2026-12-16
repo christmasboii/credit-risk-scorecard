@@ -1,0 +1,26 @@
+{
+  "score": {
+    "holdout": {
+      "psi": 0.0001,
+      "mean_score": 568.7
+    },
+    "kaggle_application_test": {
+      "psi": 0.0048,
+      "mean_score": 567.6,
+      "status": "stable"
+    },
+    "development_mean_score": 568.7
+  },
+  "features": {
+    "n_stable": 32,
+    "n_watch": 0,
+    "n_act": 1,
+    "top5": {
+      "CREDIT_TERM_MONTHS": 0.7417,
+      "EXT_SOURCE_1": 0.0846,
+      "DAYS_ID_PUBLISH": 0.0676,
+      "prev_high_yield_share": 0.0498,
+      "inst_late_share": 0.0493
+    }
+  }
+}

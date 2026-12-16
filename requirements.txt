@@ -1,0 +1,16 @@
+# Pinned versions the results in reports/ were produced with (Python 3.12)
+duckdb==2.0.1
+pandas==2.3.3
+numpy==2.5.5
+pyarrow==26.0.1
+scikit-learn==1.10.0
+lightgbm==4.7.0
+shap==0.54.1
+matplotlib==3.11.2
+plotly==7.2.0
+streamlit==1.68.0
+python-dotenv==1.2.4
+google-genai==3.10.0   # optional: LLM rewrite of decline letters (src/explain.py)
+kaggle>=1.6
+pytest==9.2.0
+ruff==0.17.7

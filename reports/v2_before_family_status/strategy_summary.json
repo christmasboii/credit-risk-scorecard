@@ -1,0 +1,34 @@
+{
+  "holdout_bad_rate_all": 0.0807,
+  "currency_note": "amounts are in the dataset's currency units (not stated by Home Credit)",
+  "lgd": 0.45,
+  "at_80pct_approval": {
+    "scorecard": {
+      "cutoff": 544.0,
+      "bad_rate_approved": 0.0484,
+      "bads_rejected_share": 0.5204,
+      "loss_avoided_share": 0.4636,
+      "realised_loss_mn": 666.53
+    },
+    "lgbm": {
+      "bad_rate_approved": 0.043,
+      "bads_rejected_share": 0.574,
+      "loss_avoided_share": 0.5389,
+      "realised_loss_mn": 573.0092
+    }
+  },
+  "fairness_by_gender_80pct": {
+    "F": {
+      "n": 40437,
+      "actual_bad_rate": 0.0711,
+      "approval_rate": 0.8244,
+      "approved_bad_rate": 0.0442
+    },
+    "M": {
+      "n": 21066,
+      "actual_bad_rate": 0.0993,
+      "approval_rate": 0.7563,
+      "approved_bad_rate": 0.0577
+    }
+  }
+}

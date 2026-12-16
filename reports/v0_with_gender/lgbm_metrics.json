@@ -1,0 +1,19 @@
+{
+  "cv_mean": {
+    "auc": 0.7869,
+    "gini": 0.5739,
+    "ks": 0.436
+  },
+  "cv_std": {
+    "auc": 0.003,
+    "gini": 0.0061,
+    "ks": 0.005
+  },
+  "holdout": {
+    "auc": 0.794,
+    "gini": 0.5879,
+    "ks": 0.4408
+  },
+  "mean_best_iteration": 852,
+  "n_features": 175
+}
